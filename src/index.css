@@ -84,3 +84,62 @@ button:active {
 .balance:hover {
   transform: scale(1.05);
 }
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  body {
+    margin: 20px;
+  }
+
+  .inputs {
+    max-width: 100%;
+    padding: 25px;
+  }
+
+  .balance {
+    position: static;
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 26px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+    margin: 10px 0;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    margin: 15px;
+  }
+
+  .inputs {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .balance {
+    font-size: 22px;
+    padding: 16px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  input,
+  select {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
